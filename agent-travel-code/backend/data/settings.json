@@ -1,0 +1,6 @@
+{
+  "openai_api_key": "sk-f2364256b04c49de9b9384c2e24417d2",
+  "openai_base_url": "https://api.deepseek.com",
+  "model_name": "deepseek-chat",
+  "max_rounds": 3
+}
